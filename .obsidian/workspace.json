@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "OS/DeadLock/DeadLock 1, 2 , 3 (End).md",
-                "mode": "source",
+                "file": "Compiler Design/Parsing/Chapter - 3.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DeadLock 1, 2 , 3 (End)"
+              "title": "Chapter - 3"
             }
           }
         ],
@@ -214,8 +214,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "101db3180830fff0",
+  "active": "485e23b596fd2d5e",
   "lastOpenFiles": [
+    "Compiler Design/Parsing/Chapter - 2.md",
+    "Compiler Design/Parsing/Chapter - 3.md",
+    "Prompt/Batch - Prompt.md",
+    "Prompt/Prompt - 1.md",
+    "Prompt/Batching - Prompt.md",
+    "Prompt/Removing the sources.md",
+    "Compiler Design/Parsing/Chapter - 1.md",
+    "Compiler Design/Index.md",
+    "Compiler Design/Parsing",
+    "Compiler Design",
+    "OS/DeadLock/DeadLock 1, 2 , 3 (End).md",
     "OS/DeadLock/DeadLock 2.pdf",
     "OS/Tests/OS - Test - 1.md",
     "Digital Logic/Boolean Algebra/Boolean Algebra 7, 8 , 9.md",
@@ -224,12 +235,10 @@
     "Maths/Linear Algebra/Linear Algebra - 1, 2, 3, 4.md",
     "OS/Process Synchronisation/Chapter - 2.md",
     "OS/Process Synchronisation/Chapter - 1.md",
-    "OS/DeadLock/DeadLock 1, 2 , 3 (End).md",
     "OS/Tests",
     "OS/Memory Management/Chapter - 2.md",
     "OS/Memory Management/Chapter - 1.md",
     "CN/IPv4 Address/Chapter - 3.md",
-    "Prompt/Prompt - 1.md",
     "CN/IPv4 Address/Chapter - 1.md",
     "Prompt",
     "CN/Error Control/Chapter - 1.md",
@@ -238,19 +247,11 @@
     "CN/IPv4 Header/IPv4 Header 1 , 2 , 3.md",
     "CN/IPv4 Header/IPv4 Header 4, 5, 6.md",
     "CN/Error Control/Chapter - 2.md",
-    "CN/Error Control/Chapter - 3.md",
-    "DSA/Trees/Chapter - 4.md",
-    "DSA/Trees/Trees Questions.md",
-    "DSA/Trees and Hashing Questions/Questions.md",
-    "DSA/Trees/Chapter - 2.md",
-    "DSA/Trees/Chapter - 1.md",
     "DSA/Trees and Hashing Questions",
     "DM/Untitled",
     "OS/CPU Scheduling/Prcoess Management & CPU Scheduling.pdf",
     "OS/Prcoess Management & CPU Scheduling.pdf",
     "OS/DeadLock",
-    "Algorithms/Tests - 1",
-    "Clippings",
     "🌁 Attachments/Pasted image 20261108235448.png",
     "🌁 Attachments/Pasted image 20261108235312.png",
     "🌁 Attachments/Pasted image 20261108235309.png",
