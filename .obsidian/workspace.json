@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Compiler Design/Parsing/Chapter - 3.md",
+                "file": "DBMS/Queries/Chapter - 1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter - 3"
+              "title": "Chapter - 1"
             }
           }
         ],
@@ -214,15 +214,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "485e23b596fd2d5e",
+  "active": "101db3180830fff0",
   "lastOpenFiles": [
-    "Compiler Design/Parsing/Chapter - 2.md",
-    "Compiler Design/Parsing/Chapter - 3.md",
     "Prompt/Batch - Prompt.md",
-    "Prompt/Prompt - 1.md",
+    "DBMS/Queries/Chapter - 1.md",
+    "DBMS/Queries",
     "Prompt/Batching - Prompt.md",
-    "Prompt/Removing the sources.md",
+    "DBMS/Relations/Chapter - 2.md",
+    "DBMS/Relations/Chapter - 1.md",
+    "DBMS/Relations/Chatper - 3.md",
+    "DBMS/Relations",
     "Compiler Design/Parsing/Chapter - 1.md",
+    "DBMS",
+    "Compiler Design/Parsing/Chapter - 4.md",
+    "Compiler Design/Parsing/Chapter - 3.md",
+    "Compiler Design/Parsing/Chapter - 2.md",
+    "Prompt/Prompt - 1.md",
+    "Prompt/Removing the sources.md",
     "Compiler Design/Index.md",
     "Compiler Design/Parsing",
     "Compiler Design",
@@ -242,16 +250,8 @@
     "CN/IPv4 Address/Chapter - 1.md",
     "Prompt",
     "CN/Error Control/Chapter - 1.md",
-    "CN/IPv4 Address/Chapter - 2.md",
-    "CN/IPv4 Address/IPv4 Address.md",
-    "CN/IPv4 Header/IPv4 Header 1 , 2 , 3.md",
-    "CN/IPv4 Header/IPv4 Header 4, 5, 6.md",
-    "CN/Error Control/Chapter - 2.md",
     "DSA/Trees and Hashing Questions",
     "DM/Untitled",
-    "OS/CPU Scheduling/Prcoess Management & CPU Scheduling.pdf",
-    "OS/Prcoess Management & CPU Scheduling.pdf",
-    "OS/DeadLock",
     "🌁 Attachments/Pasted image 20261108235448.png",
     "🌁 Attachments/Pasted image 20261108235312.png",
     "🌁 Attachments/Pasted image 20261108235309.png",
