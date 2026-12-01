@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/Queries/Chapter - 1.md",
+                "file": "DBMS/Relations/Questions.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter - 1"
+              "title": "Questions"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "f4d17af61d33499d",
@@ -216,12 +217,13 @@
   },
   "active": "101db3180830fff0",
   "lastOpenFiles": [
-    "Prompt/Batch - Prompt.md",
+    "DBMS/Relations/Chapter - 1.md",
     "DBMS/Queries/Chapter - 1.md",
+    "DBMS/Relations/Questions.md",
+    "Prompt/Batch - Prompt.md",
     "DBMS/Queries",
     "Prompt/Batching - Prompt.md",
     "DBMS/Relations/Chapter - 2.md",
-    "DBMS/Relations/Chapter - 1.md",
     "DBMS/Relations/Chatper - 3.md",
     "DBMS/Relations",
     "Compiler Design/Parsing/Chapter - 1.md",
@@ -249,7 +251,6 @@
     "CN/IPv4 Address/Chapter - 3.md",
     "CN/IPv4 Address/Chapter - 1.md",
     "Prompt",
-    "CN/Error Control/Chapter - 1.md",
     "DSA/Trees and Hashing Questions",
     "DM/Untitled",
     "🌁 Attachments/Pasted image 20261108235448.png",
