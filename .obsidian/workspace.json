@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/Relations/Questions.md",
-                "mode": "preview",
+                "file": "Compiler Design/Parsing/Chapter - 6.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Questions"
+              "title": "Chapter - 6"
             }
           }
         ],
@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "f4d17af61d33499d",
@@ -217,23 +216,27 @@
   },
   "active": "101db3180830fff0",
   "lastOpenFiles": [
-    "DBMS/Relations/Chapter - 1.md",
+    "Compiler Design/Parsing/Chapter - 5.md",
+    "Compiler Design/Parsing/Chapter - 6.md",
+    "Compiler Design/Parsing/Chapter - 4.md",
+    "Compiler Design/Index.md",
+    "Prompt/Batching - Prompt.md",
+    "Compiler Design/Parsing/Chapter - 3.md",
+    "Compiler Design/Parsing/Chapter - 2.md",
+    "Compiler Design/Parsing/Chapter - 8.md",
+    "Compiler Design/Parsing/Chapter - 7.md",
+    "Compiler Design/Parsing/Chapter - 1.md",
     "DBMS/Queries/Chapter - 1.md",
     "DBMS/Relations/Questions.md",
+    "DBMS/Relations/Chapter - 1.md",
     "Prompt/Batch - Prompt.md",
     "DBMS/Queries",
-    "Prompt/Batching - Prompt.md",
     "DBMS/Relations/Chapter - 2.md",
     "DBMS/Relations/Chatper - 3.md",
     "DBMS/Relations",
-    "Compiler Design/Parsing/Chapter - 1.md",
     "DBMS",
-    "Compiler Design/Parsing/Chapter - 4.md",
-    "Compiler Design/Parsing/Chapter - 3.md",
-    "Compiler Design/Parsing/Chapter - 2.md",
     "Prompt/Prompt - 1.md",
     "Prompt/Removing the sources.md",
-    "Compiler Design/Index.md",
     "Compiler Design/Parsing",
     "Compiler Design",
     "OS/DeadLock/DeadLock 1, 2 , 3 (End).md",
@@ -246,10 +249,6 @@
     "OS/Process Synchronisation/Chapter - 2.md",
     "OS/Process Synchronisation/Chapter - 1.md",
     "OS/Tests",
-    "OS/Memory Management/Chapter - 2.md",
-    "OS/Memory Management/Chapter - 1.md",
-    "CN/IPv4 Address/Chapter - 3.md",
-    "CN/IPv4 Address/Chapter - 1.md",
     "Prompt",
     "DSA/Trees and Hashing Questions",
     "DM/Untitled",
